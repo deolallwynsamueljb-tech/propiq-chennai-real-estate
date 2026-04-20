@@ -1,0 +1,601 @@
+location,area_sqft,bedrooms,bathrooms,floor,age_years,parking,gym,swimming_pool,furnishing,price
+T Nagar,1628.0,2,2,8.0,3.0,2,0,0,Semi-Furnished,17295747
+Ambattur,2089.0,4,5,6.0,14.0,0,1,0,Semi-Furnished,11877824
+Porur,1203.0,2,2,2.0,0.0,2,1,1,Furnished,12295325
+Sholinganallur,1281.0,3,3,19.0,10.0,1,0,0,Unfurnished,9529176
+Anna Nagar,2028.0,2,1,5.0,6.0,2,1,0,Semi-Furnished,22152200
+Anna Nagar,1123.0,4,3,20.0,16.0,1,0,0,Furnished,11379219
+Adyar,2568.0,5,5,1.0,26.0,2,0,0,Furnished,26709072
+Chromepet,1701.0,3,3,5.0,19.0,1,0,1,Semi-Furnished,8204020
+Sholinganallur,2353.0,4,4,2.0,23.0,1,0,0,Semi-Furnished,15359497
+Porur,2436.0,1,1,15.0,17.0,0,1,0,Semi-Furnished,14814159
+Adyar,2694.0,4,4,7.0,21.0,2,1,0,Semi-Furnished,24950204
+Ambattur,1744.0,2,2,1.0,21.0,1,1,0,Semi-Furnished,8483844
+Chromepet,1679.0,4,4,16.0,11.0,1,1,0,Unfurnished,9732651
+Anna Nagar,706.0,1,2,8.0,8.0,2,1,1,Furnished,8115522
+Anna Nagar,647.0,3,3,11.0,4.0,1,0,1,Furnished,9236277
+Anna Nagar,936.0,3,3,2.0,9.0,1,1,1,Semi-Furnished,11279159
+T Nagar,1649.0,2,3,10.0,3.0,1,0,0,Semi-Furnished,17099145
+Velachery,1880.0,2,2,0.0,,1,1,1,Furnished,17696537
+Velachery,2655.0,2,3,12.0,27.0,1,1,0,Semi-Furnished,17982750
+T Nagar,1224.0,2,2,,,0,0,0,Furnished,10951652
+Sholinganallur,2490.0,3,4,4.0,9.0,1,1,0,Semi-Furnished,21701166
+Adyar,1876.0,2,2,20.0,10.0,1,1,0,Semi-Furnished,21964227
+T Nagar,2315.0,2,2,16.0,20.0,2,1,0,Semi-Furnished,19436346
+T Nagar,902.0,1,1,5.0,23.0,0,0,1,Unfurnished,6786817
+Velachery,1238.0,4,5,20.0,9.0,1,0,0,Semi-Furnished,11161689
+Porur,655.0,2,3,10.0,27.0,2,0,0,Unfurnished,5000000
+Anna Nagar,1325.0,2,1,17.0,,0,0,0,Semi-Furnished,14169911
+Velachery,1125.0,1,1,3.0,1.0,1,0,1,Semi-Furnished,10675229
+Sholinganallur,1073.0,3,4,2.0,22.0,2,1,1,Unfurnished,7218384
+Adyar,627.0,4,4,12.0,7.0,2,0,1,Unfurnished,8062186
+Sholinganallur,2725.0,2,2,8.0,15.0,2,1,0,Semi-Furnished,18964923
+Anna Nagar,964.0,2,3,20.0,26.0,2,1,0,Semi-Furnished,8799087
+Adyar,1125.0,3,3,5.0,21.0,2,1,0,Furnished,12636355
+Ambattur,1935.0,4,4,11.0,4.0,1,0,0,Furnished,13849985
+Ambattur,1482.0,2,2,1.0,26.0,2,1,0,Semi-Furnished,7568441
+Chromepet,,3,3,2.0,24.0,0,1,0,Semi-Furnished,8519086
+T Nagar,1626.0,4,5,2.0,2.0,2,0,0,Semi-Furnished,19669812
+Adyar,2246.0,2,2,11.0,11.0,1,0,1,Furnished,26562929
+Porur,1518.0,3,4,14.0,12.0,1,1,0,Unfurnished,10589975
+Velachery,2374.0,3,3,8.0,12.0,1,0,0,Unfurnished,17889542
+Adyar,2131.0,3,4,7.0,9.0,2,0,0,Unfurnished,22252533
+Velachery,2506.0,1,1,10.0,3.0,0,0,1,Semi-Furnished,23074000
+Adyar,1815.0,1,1,15.0,8.0,2,0,1,Unfurnished,19816753
+Ambattur,2254.0,4,3,3.0,21.0,2,1,1,Unfurnished,10490881
+Anna Nagar,1084.0,5,5,,23.0,1,0,1,Semi-Furnished,9915629
+Sholinganallur,2675.0,3,3,6.0,22.0,2,1,0,Semi-Furnished,17059325
+T Nagar,1313.0,3,4,1.0,26.0,2,1,0,Unfurnished,10642582
+Velachery,1662.0,3,3,4.0,1.0,1,1,0,Semi-Furnished,16176705
+Velachery,2576.0,3,2,6.0,18.0,1,1,0,Semi-Furnished,18024900
+Anna Nagar,1896.0,2,2,3.0,0.0,1,1,0,Furnished,25581337
+Ambattur,1854.0,1,1,4.0,24.0,1,0,0,Furnished,10360687
+Porur,2733.0,4,4,0.0,6.0,1,1,1,Unfurnished,20204452
+Ambattur,725.0,2,3,0.0,16.0,2,1,1,Semi-Furnished,5000000
+Chromepet,1136.0,4,5,14.0,2.0,0,1,1,Semi-Furnished,8481588
+Sholinganallur,2792.0,2,3,19.0,19.0,2,1,1,Furnished,18575940
+Ambattur,2672.0,1,1,18.0,19.0,1,0,0,Semi-Furnished,13116925
+Adyar,2203.0,2,2,9.0,20.0,1,0,0,Semi-Furnished,20745271
+Anna Nagar,666.0,3,3,17.0,2.0,2,1,0,Furnished,9123809
+Adyar,832.0,4,4,2.0,2.0,2,0,0,Unfurnished,12216169
+T Nagar,2756.0,2,3,10.0,16.0,1,1,1,Furnished,26693753
+T Nagar,1769.0,4,3,14.0,6.0,1,0,0,Semi-Furnished,19425694
+Anna Nagar,2758.0,3,3,10.0,26.0,1,0,1,Unfurnished,24111793
+Chromepet,710.0,4,3,16.0,25.0,0,0,0,Semi-Furnished,5000000
+T Nagar,2093.0,2,2,16.0,13.0,1,0,0,Unfurnished,18858162
+Anna Nagar,2681.0,4,5,5.0,16.0,1,1,0,Unfurnished,24350088
+Velachery,1222.0,3,3,4.0,17.0,1,0,0,Unfurnished,8811896
+Anna Nagar,2141.0,2,2,7.0,12.0,2,1,0,Furnished,22965798
+Chromepet,1905.0,2,3,1.0,19.0,1,1,0,Furnished,11096725
+Adyar,2361.0,4,4,15.0,19.0,1,0,1,Semi-Furnished,23167846
+Ambattur,2575.0,5,4,19.0,20.0,1,1,0,Semi-Furnished,12586942
+Porur,1476.0,1,1,11.0,,2,1,0,Unfurnished,7961214
+Anna Nagar,2589.0,3,3,5.0,17.0,2,1,0,Unfurnished,21963928
+Adyar,1912.0,4,3,0.0,3.0,1,0,0,Unfurnished,22146348
+Chromepet,2060.0,4,5,3.0,0.0,2,1,1,Unfurnished,15379499
+Porur,2333.0,5,5,16.0,17.0,1,1,0,Unfurnished,13283563
+Porur,2205.0,3,4,12.0,0.0,1,0,1,Semi-Furnished,19240893
+Porur,2126.0,3,3,17.0,25.0,1,0,0,Semi-Furnished,11766648
+Adyar,2230.0,2,2,4.0,25.0,1,1,1,Unfurnished,19194145
+T Nagar,1760.0,2,2,2.0,12.0,2,0,0,Furnished,18663085
+Adyar,1358.0,3,3,10.0,19.0,2,1,0,Furnished,14943138
+Chromepet,842.0,3,3,12.0,19.0,0,0,0,Semi-Furnished,5000000
+Sholinganallur,1663.0,2,3,3.0,22.0,1,1,0,Unfurnished,10112499
+T Nagar,828.0,4,4,13.0,9.0,1,1,0,Furnished,9610465
+Adyar,1519.0,3,3,10.0,26.0,0,0,0,Unfurnished,13871150
+T Nagar,1846.0,3,3,9.0,10.0,1,0,0,Unfurnished,16581974
+T Nagar,605.0,3,2,18.0,8.0,1,1,0,Semi-Furnished,7197639
+Porur,1067.0,3,3,17.0,8.0,1,1,0,Furnished,9484516
+Sholinganallur,2355.0,2,2,5.0,4.0,1,1,1,Furnished,22738190
+Chromepet,674.0,2,1,14.0,25.0,1,0,0,Unfurnished,5000000
+Velachery,603.0,2,2,20.0,0.0,1,0,0,Unfurnished,5673401
+Adyar,,2,2,9.0,16.0,2,0,0,Unfurnished,22024694
+Porur,1245.0,3,3,4.0,21.0,1,1,1,Semi-Furnished,7583599
+Porur,717.0,3,3,4.0,1.0,2,0,0,Furnished,6962860
+Sholinganallur,2229.0,1,1,9.0,23.0,1,0,0,Furnished,15279901
+Porur,2621.0,4,5,4.0,,2,1,1,Unfurnished,18474656
+Velachery,1546.0,2,2,2.0,8.0,2,1,1,Furnished,14927625
+Velachery,2064.0,4,4,5.0,3.0,1,0,0,Semi-Furnished,19050569
+Velachery,793.0,5,4,3.0,4.0,1,0,0,Semi-Furnished,8866151
+Adyar,1446.0,2,3,,,2,1,1,Furnished,18248380
+Adyar,2015.0,3,3,8.0,,1,1,0,Furnished,20562714
+Adyar,2058.0,1,1,16.0,18.0,1,0,0,Semi-Furnished,19428454
+Sholinganallur,2268.0,3,4,12.0,20.0,1,1,0,Semi-Furnished,14188293
+T Nagar,2033.0,3,3,14.0,2.0,1,1,1,Furnished,26002691
+Velachery,1741.0,2,2,19.0,11.0,0,0,0,Unfurnished,12499380
+Ambattur,2410.0,3,3,16.0,25.0,2,0,1,Unfurnished,10824906
+Anna Nagar,1323.0,2,2,12.0,18.0,1,1,0,Semi-Furnished,12251683
+T Nagar,824.0,2,3,15.0,18.0,1,1,0,Unfurnished,6877096
+Porur,1131.0,3,3,3.0,12.0,2,0,0,Semi-Furnished,8460964
+Anna Nagar,712.0,2,2,4.0,27.0,1,1,0,Semi-Furnished,6361408
+Adyar,2787.0,3,3,4.0,6.0,2,1,1,Unfurnished,31848017
+Anna Nagar,1158.0,3,2,8.0,14.0,1,0,1,Unfurnished,10691414
+Anna Nagar,2648.0,5,5,16.0,22.0,0,1,0,Unfurnished,20903882
+Ambattur,2737.0,2,2,12.0,,2,1,0,Furnished,17674792
+Chromepet,1253.0,3,3,1.0,,1,0,0,Furnished,7626286
+Sholinganallur,919.0,3,3,12.0,7.0,2,0,0,Unfurnished,7706664
+Chromepet,2173.0,2,2,20.0,4.0,2,0,0,Semi-Furnished,15541115
+Chromepet,2428.0,5,5,18.0,20.0,2,1,0,Semi-Furnished,13642720
+Anna Nagar,2517.0,3,3,2.0,13.0,1,1,0,Unfurnished,22778829
+Chromepet,738.0,3,2,9.0,3.0,2,0,1,Unfurnished,6077394
+Velachery,2626.0,3,4,1.0,22.0,1,1,1,Unfurnished,16658285
+Chromepet,1501.0,5,5,12.0,9.0,1,1,0,Semi-Furnished,10437793
+Chromepet,1289.0,4,4,18.0,19.0,2,1,1,Unfurnished,7679738
+T Nagar,2639.0,3,3,16.0,14.0,1,0,0,Furnished,26678901
+Adyar,609.0,3,3,20.0,17.0,2,0,0,Furnished,7186472
+Anna Nagar,860.0,2,2,13.0,19.0,2,0,0,Semi-Furnished,8020815
+Velachery,2542.0,2,2,11.0,12.0,2,1,0,Furnished,20274892
+Chromepet,2273.0,3,3,20.0,,1,0,0,Semi-Furnished,15132474
+Chromepet,2660.0,1,1,11.0,8.0,2,1,0,Unfurnished,14931219
+Adyar,1791.0,3,3,10.0,15.0,1,0,1,Semi-Furnished,17962692
+Velachery,2219.0,2,1,6.0,18.0,2,0,0,Furnished,16909010
+T Nagar,920.0,2,2,3.0,15.0,1,1,0,Semi-Furnished,7719110
+Anna Nagar,1942.0,3,4,18.0,6.0,0,1,1,Semi-Furnished,23446206
+Adyar,2236.0,4,4,0.0,13.0,1,0,0,Semi-Furnished,24806316
+T Nagar,2594.0,1,1,2.0,27.0,1,0,0,Unfurnished,17962088
+Ambattur,,3,3,,13.0,1,1,0,Unfurnished,14466834
+T Nagar,2638.0,4,5,14.0,24.0,2,0,0,Semi-Furnished,24048816
+Velachery,,2,2,1.0,26.0,1,0,0,Unfurnished,10662560
+Porur,2204.0,4,5,10.0,3.0,1,1,0,Furnished,19088765
+T Nagar,835.0,2,2,3.0,25.0,0,0,0,Semi-Furnished,7387841
+Ambattur,2569.0,2,2,18.0,14.0,1,1,1,Unfurnished,12874447
+Ambattur,933.0,5,5,16.0,2.0,1,0,0,Semi-Furnished,7427961
+Anna Nagar,2508.0,2,2,2.0,4.0,0,0,0,Unfurnished,27747456
+Velachery,975.0,3,3,17.0,0.0,1,0,0,Semi-Furnished,9805368
+T Nagar,1760.0,4,4,7.0,2.0,1,0,0,Unfurnished,19001599
+Anna Nagar,2170.0,1,2,18.0,,0,0,0,Semi-Furnished,19273411
+Adyar,1919.0,3,3,4.0,23.0,1,0,1,Semi-Furnished,17574390
+Sholinganallur,2455.0,5,5,6.0,26.0,1,1,0,Semi-Furnished,15669115
+Velachery,1972.0,2,2,20.0,7.0,2,0,0,Unfurnished,15041360
+Adyar,1472.0,4,4,7.0,3.0,2,0,0,Semi-Furnished,18489615
+Anna Nagar,1852.0,3,3,,1.0,1,1,0,Unfurnished,21217799
+Ambattur,2451.0,3,4,16.0,23.0,2,1,0,Semi-Furnished,11080187
+Anna Nagar,1914.0,3,4,4.0,23.0,1,0,0,Furnished,17222345
+Anna Nagar,1324.0,2,3,3.0,9.0,1,1,1,Semi-Furnished,15588181
+Velachery,2652.0,4,3,18.0,3.0,2,0,0,Semi-Furnished,23881602
+Ambattur,677.0,4,4,20.0,,1,0,0,Unfurnished,5103208
+Anna Nagar,731.0,3,3,1.0,,2,1,0,Semi-Furnished,9637007
+Porur,1200.0,4,4,10.0,24.0,0,1,0,Unfurnished,7072191
+Porur,2372.0,3,3,12.0,16.0,1,0,0,Semi-Furnished,15501783
+Anna Nagar,1665.0,3,4,14.0,22.0,0,0,1,Semi-Furnished,14764981
+Porur,2736.0,3,3,11.0,,2,1,0,Unfurnished,15049043
+T Nagar,2463.0,3,3,20.0,23.0,1,0,0,Furnished,21454513
+Sholinganallur,1918.0,3,3,10.0,19.0,2,1,0,Semi-Furnished,13292839
+Sholinganallur,1215.0,4,4,6.0,22.0,1,0,0,Unfurnished,7247980
+Velachery,2488.0,3,3,4.0,,1,1,0,Unfurnished,18234064
+Adyar,1646.0,1,1,16.0,4.0,0,1,0,Semi-Furnished,20188079
+Chromepet,1174.0,2,2,19.0,20.0,1,1,0,Semi-Furnished,6104587
+T Nagar,2790.0,3,3,8.0,8.0,2,1,0,Semi-Furnished,28426150
+Anna Nagar,1592.0,3,3,13.0,24.0,1,1,0,Semi-Furnished,13335087
+Adyar,2792.0,3,2,11.0,,2,0,0,Unfurnished,24840160
+Sholinganallur,1848.0,3,3,5.0,27.0,2,0,0,Unfurnished,10589882
+Porur,1102.0,3,2,16.0,21.0,1,0,0,Semi-Furnished,7104873
+Adyar,2597.0,3,3,18.0,5.0,1,1,0,Furnished,34262619
+Velachery,1420.0,2,2,18.0,,0,1,0,Semi-Furnished,12476425
+Anna Nagar,2751.0,3,3,15.0,24.0,0,0,0,Furnished,24030148
+Sholinganallur,2570.0,3,3,11.0,9.0,0,0,0,Furnished,22165261
+Anna Nagar,797.0,4,5,11.0,7.0,1,0,0,Semi-Furnished,9393933
+Porur,2269.0,3,3,19.0,6.0,1,1,0,Furnished,18114629
+T Nagar,1802.0,1,1,5.0,,1,1,0,Furnished,21266118
+Ambattur,2071.0,2,2,3.0,5.0,1,1,1,Semi-Furnished,12791968
+Adyar,2246.0,1,1,5.0,20.0,1,1,0,Furnished,22079498
+T Nagar,2292.0,3,3,10.0,19.0,1,0,0,Furnished,21302540
+Adyar,1912.0,2,1,0.0,2.0,2,1,0,Semi-Furnished,24712690
+Ambattur,2635.0,3,3,14.0,18.0,0,0,0,Furnished,14945406
+Chromepet,1077.0,3,3,10.0,21.0,1,0,0,Semi-Furnished,5752452
+Anna Nagar,1854.0,2,2,18.0,14.0,2,0,0,Furnished,19200717
+Sholinganallur,1522.0,3,2,,3.0,1,0,1,Unfurnished,12677533
+Chromepet,1019.0,2,2,16.0,27.0,1,1,0,Unfurnished,5368622
+Sholinganallur,,3,3,18.0,11.0,1,0,0,Unfurnished,12977431
+Velachery,1550.0,2,2,20.0,5.0,1,1,0,Semi-Furnished,13801839
+Anna Nagar,1877.0,4,4,13.0,18.0,1,1,0,Unfurnished,16020205
+Adyar,2457.0,2,2,,3.0,1,1,0,Unfurnished,27259523
+Chromepet,1116.0,5,5,18.0,14.0,1,0,1,Furnished,8289912
+Ambattur,2258.0,3,3,,8.0,1,1,0,Semi-Furnished,13344576
+Sholinganallur,2465.0,4,5,14.0,4.0,2,0,1,Unfurnished,20758106
+T Nagar,1741.0,3,3,3.0,12.0,2,1,1,Semi-Furnished,16971306
+T Nagar,2532.0,3,3,6.0,22.0,1,1,0,Furnished,22104593
+Porur,,3,3,12.0,25.0,2,1,0,Unfurnished,7859916
+Chromepet,2500.0,3,3,2.0,17.0,1,0,0,Unfurnished,11933893
+Chromepet,2662.0,3,3,15.0,4.0,1,1,0,Furnished,21420974
+Porur,2694.0,3,3,8.0,24.0,2,0,0,Semi-Furnished,15964898
+Sholinganallur,729.0,3,2,7.0,15.0,1,0,0,Furnished,6115047
+Adyar,694.0,1,2,19.0,,1,0,1,Unfurnished,6163176
+Anna Nagar,2555.0,2,2,12.0,18.0,1,0,0,Semi-Furnished,23101937
+Chromepet,1393.0,3,3,16.0,13.0,1,0,0,Semi-Furnished,8835603
+Sholinganallur,2434.0,3,3,16.0,24.0,2,1,0,Unfurnished,14087246
+Adyar,2716.0,4,4,16.0,15.0,2,1,0,Semi-Furnished,26898321
+Adyar,2283.0,3,3,0.0,26.0,2,0,0,Unfurnished,19430673
+Sholinganallur,610.0,5,5,7.0,14.0,2,0,0,Semi-Furnished,5554045
+Adyar,2465.0,2,2,18.0,21.0,1,0,0,Semi-Furnished,22647819
+Anna Nagar,1311.0,2,2,5.0,3.0,1,0,1,Semi-Furnished,15624514
+Velachery,2670.0,2,3,2.0,6.0,0,0,1,Furnished,25985914
+Porur,1414.0,3,3,4.0,15.0,1,1,1,Semi-Furnished,9572088
+Sholinganallur,945.0,4,4,12.0,23.0,1,0,0,Furnished,6822284
+Anna Nagar,962.0,2,3,14.0,21.0,2,0,1,Unfurnished,8296432
+Porur,2788.0,3,3,13.0,20.0,1,0,0,Unfurnished,14311378
+Anna Nagar,1584.0,3,3,15.0,21.0,1,1,0,Unfurnished,13356438
+T Nagar,2239.0,3,4,17.0,20.0,1,1,0,Semi-Furnished,18436089
+Porur,1427.0,3,3,10.0,7.0,1,1,0,Semi-Furnished,11083065
+Sholinganallur,955.0,2,2,2.0,,2,1,0,Semi-Furnished,6882529
+Chromepet,1947.0,3,3,9.0,15.0,1,0,0,Unfurnished,10984296
+Sholinganallur,2463.0,3,3,9.0,26.0,1,0,0,Furnished,17268819
+Sholinganallur,726.0,1,1,20.0,22.0,2,1,1,Unfurnished,5000000
+Adyar,1203.0,3,4,15.0,9.0,1,0,0,Semi-Furnished,14600919
+T Nagar,2528.0,2,2,11.0,9.0,1,1,0,Unfurnished,24523089
+Anna Nagar,1613.0,3,2,1.0,26.0,1,0,0,Unfurnished,13239433
+Anna Nagar,650.0,3,4,8.0,1.0,2,0,0,Unfurnished,8254844
+Ambattur,2030.0,3,3,2.0,8.0,0,1,1,Semi-Furnished,12680626
+T Nagar,2392.0,3,3,14.0,,2,1,0,Furnished,22144737
+Chromepet,2236.0,2,2,2.0,10.0,2,1,0,Semi-Furnished,14072084
+Sholinganallur,2245.0,3,3,18.0,9.0,1,0,0,Semi-Furnished,17240480
+Chromepet,1805.0,2,2,17.0,21.0,2,1,1,Furnished,10319632
+Velachery,2454.0,2,3,,24.0,2,0,0,Semi-Furnished,15113069
+Sholinganallur,1166.0,4,4,16.0,16.0,2,0,1,Semi-Furnished,8542157
+Velachery,1535.0,1,1,7.0,3.0,2,0,0,Semi-Furnished,13586556
+Anna Nagar,2534.0,3,2,6.0,15.0,1,0,0,Semi-Furnished,24501130
+Porur,1932.0,3,4,6.0,19.0,1,0,0,Furnished,12982067
+Anna Nagar,801.0,2,3,2.0,14.0,1,0,1,Unfurnished,8115787
+Adyar,716.0,2,2,0.0,24.0,1,0,0,Furnished,7885743
+Sholinganallur,,2,1,3.0,26.0,1,0,0,Semi-Furnished,9718932
+Anna Nagar,1174.0,4,3,4.0,20.0,2,0,0,Semi-Furnished,10665666
+Ambattur,1136.0,3,3,0.0,4.0,2,0,0,Unfurnished,7241778
+Ambattur,,2,2,14.0,5.0,1,0,0,Furnished,16179305
+Ambattur,2722.0,3,3,4.0,16.0,2,1,1,Semi-Furnished,13603933
+T Nagar,985.0,3,4,,0.0,2,0,0,Semi-Furnished,12399662
+Adyar,1074.0,2,2,7.0,24.0,1,0,0,Furnished,11335990
+Ambattur,1017.0,3,2,7.0,18.0,1,0,1,Semi-Furnished,5817659
+Velachery,1538.0,3,3,4.0,3.0,1,1,0,Unfurnished,12946274
+Ambattur,1554.0,4,3,8.0,16.0,2,1,0,Unfurnished,8088071
+Ambattur,1475.0,2,1,0.0,8.0,1,1,0,Furnished,9414516
+Chromepet,1362.0,2,2,3.0,23.0,1,1,0,Furnished,7199567
+T Nagar,1802.0,2,2,2.0,1.0,0,1,0,Semi-Furnished,20572091
+T Nagar,1805.0,3,3,1.0,7.0,2,1,0,Semi-Furnished,18680458
+Chromepet,1263.0,2,3,7.0,14.0,2,1,0,Furnished,9005524
+T Nagar,624.0,3,3,8.0,6.0,2,0,0,Furnished,8312091
+Anna Nagar,2590.0,4,4,1.0,26.0,2,0,1,Unfurnished,21189032
+Sholinganallur,1803.0,3,4,13.0,5.0,2,0,1,Unfurnished,14496566
+Ambattur,1309.0,3,3,13.0,0.0,2,1,1,Furnished,10887503
+Porur,2479.0,4,4,3.0,14.0,2,1,1,Semi-Furnished,16943341
+Sholinganallur,1784.0,3,4,5.0,22.0,2,1,0,Semi-Furnished,11675851
+Adyar,884.0,3,2,10.0,25.0,1,0,1,Furnished,10202488
+Sholinganallur,662.0,1,1,2.0,6.0,0,0,0,Semi-Furnished,5149533
+Ambattur,1602.0,5,5,7.0,24.0,1,0,0,Semi-Furnished,8248444
+Anna Nagar,1261.0,2,2,2.0,16.0,1,0,0,Unfurnished,11418119
+Velachery,2092.0,2,2,13.0,1.0,1,1,0,Unfurnished,18068468
+Chromepet,1566.0,1,1,12.0,26.0,1,1,1,Semi-Furnished,8685115
+Porur,1448.0,3,2,12.0,8.0,2,0,1,Unfurnished,11036396
+Porur,1707.0,2,2,1.0,8.0,2,1,0,Semi-Furnished,12540983
+Porur,1288.0,2,2,12.0,12.0,2,0,1,Semi-Furnished,9490275
+T Nagar,747.0,2,2,18.0,5.0,1,1,0,Semi-Furnished,8293262
+T Nagar,941.0,2,2,5.0,5.0,0,0,0,Furnished,10752171
+Chromepet,1686.0,3,4,15.0,19.0,0,0,0,Furnished,9729085
+Chromepet,2324.0,3,3,1.0,19.0,1,0,0,Semi-Furnished,12839717
+Chromepet,1983.0,2,3,7.0,20.0,0,0,1,Unfurnished,9947679
+Ambattur,926.0,3,3,16.0,2.0,0,0,1,Furnished,7406917
+Velachery,2392.0,3,3,1.0,16.0,2,1,1,Semi-Furnished,18195589
+Velachery,2359.0,1,1,9.0,16.0,2,1,0,Semi-Furnished,16945888
+Chromepet,1589.0,2,3,15.0,11.0,1,1,1,Unfurnished,9183787
+Sholinganallur,1551.0,5,5,5.0,15.0,0,0,0,Furnished,12234935
+Porur,1322.0,3,3,1.0,14.0,1,1,1,Unfurnished,8904814
+Chromepet,2679.0,2,2,1.0,12.0,0,0,0,Unfurnished,15187309
+Chromepet,,3,3,12.0,22.0,2,0,0,Semi-Furnished,5715925
+T Nagar,2100.0,2,2,14.0,0.0,1,1,0,Unfurnished,22073634
+T Nagar,885.0,3,4,1.0,16.0,1,1,0,Furnished,9188633
+Adyar,2665.0,2,3,6.0,2.0,1,0,0,Semi-Furnished,32874316
+Sholinganallur,1368.0,2,2,2.0,25.0,0,0,0,Unfurnished,7948593
+Adyar,1994.0,2,1,7.0,14.0,1,1,0,Furnished,22356485
+Velachery,793.0,4,4,13.0,3.0,2,0,0,Semi-Furnished,8194110
+Velachery,1587.0,3,3,6.0,3.0,1,0,0,Semi-Furnished,15253854
+Anna Nagar,1736.0,2,1,20.0,17.0,0,1,0,Semi-Furnished,16417157
+Sholinganallur,2761.0,2,2,6.0,16.0,1,0,0,Unfurnished,17948115
+Adyar,2301.0,3,3,0.0,18.0,1,0,0,Furnished,22333624
+Adyar,1546.0,2,3,16.0,10.0,2,0,0,Unfurnished,16208999
+Chromepet,1430.0,2,2,8.0,19.0,1,1,1,Semi-Furnished,7829595
+T Nagar,2520.0,5,5,20.0,2.0,1,1,1,Unfurnished,25522538
+Adyar,654.0,2,2,12.0,7.0,1,1,0,Semi-Furnished,7971840
+Velachery,1399.0,3,3,20.0,13.0,1,1,1,Semi-Furnished,11246324
+Porur,1377.0,5,5,18.0,25.0,1,1,1,Unfurnished,8439906
+Anna Nagar,2081.0,2,2,20.0,0.0,1,0,1,Semi-Furnished,25322618
+Sholinganallur,2501.0,1,1,18.0,13.0,1,0,0,Semi-Furnished,16500678
+Adyar,2734.0,2,3,16.0,1.0,2,1,0,Semi-Furnished,34792516
+Adyar,654.0,4,4,9.0,22.0,1,1,0,Unfurnished,6527021
+Velachery,2423.0,4,4,9.0,3.0,2,1,0,Semi-Furnished,22477673
+Velachery,1801.0,3,3,3.0,,1,1,0,Unfurnished,11719770
+Sholinganallur,1432.0,2,2,7.0,26.0,2,0,0,Semi-Furnished,9325723
+Porur,912.0,4,3,19.0,18.0,2,0,1,Semi-Furnished,6447357
+Ambattur,2458.0,4,5,19.0,5.0,1,0,1,Unfurnished,15241029
+Velachery,2607.0,3,3,17.0,24.0,2,0,0,Unfurnished,15828401
+T Nagar,2606.0,4,4,13.0,0.0,0,0,0,Unfurnished,28175123
+Chromepet,2390.0,4,4,17.0,16.0,2,1,0,Unfurnished,12472724
+Anna Nagar,927.0,3,3,13.0,7.0,1,1,1,Semi-Furnished,11461057
+Velachery,1887.0,3,3,19.0,18.0,0,0,0,Furnished,14015319
+Adyar,2743.0,2,2,20.0,20.0,1,1,0,Furnished,28346811
+Adyar,1711.0,2,3,14.0,0.0,2,1,0,Unfurnished,21942029
+Ambattur,1911.0,3,3,3.0,4.0,0,0,0,Unfurnished,11157839
+Chromepet,1051.0,2,2,12.0,26.0,1,1,0,Furnished,6253848
+Porur,2123.0,4,4,7.0,15.0,2,1,0,Furnished,16122740
+T Nagar,764.0,5,5,,5.0,2,1,1,Furnished,10765677
+Anna Nagar,781.0,3,3,11.0,7.0,1,1,1,Unfurnished,8959447
+Anna Nagar,1509.0,2,2,13.0,12.0,1,1,1,Semi-Furnished,15053126
+Anna Nagar,1422.0,2,2,1.0,15.0,0,0,1,Semi-Furnished,13528348
+Velachery,1543.0,2,1,17.0,2.0,1,0,0,Semi-Furnished,14277992
+Porur,2601.0,3,3,1.0,18.0,1,0,0,Unfurnished,14638131
+Sholinganallur,2654.0,3,3,10.0,11.0,2,1,0,Unfurnished,18017954
+Anna Nagar,929.0,4,4,8.0,15.0,0,0,1,Semi-Furnished,10010841
+Ambattur,1374.0,3,3,11.0,26.0,1,0,0,Furnished,7637729
+Porur,2798.0,4,5,16.0,,0,1,0,Semi-Furnished,19674183
+Sholinganallur,746.0,4,4,14.0,9.0,1,1,0,Unfurnished,6446769
+Sholinganallur,1514.0,2,2,16.0,24.0,1,1,0,Unfurnished,8543356
+T Nagar,2171.0,4,4,17.0,19.0,1,0,0,Furnished,18245694
+Anna Nagar,1908.0,2,2,5.0,,1,0,0,Furnished,24897593
+T Nagar,681.0,2,1,16.0,11.0,2,0,0,Furnished,7723948
+Porur,1113.0,3,3,,22.0,1,0,0,Semi-Furnished,6937422
+Adyar,2520.0,2,2,7.0,1.0,2,0,1,Unfurnished,31226775
+Adyar,2539.0,3,3,8.0,23.0,2,1,0,Furnished,28891523
+Adyar,1345.0,3,3,5.0,21.0,1,1,0,Semi-Furnished,13267493
+Adyar,2009.0,3,3,4.0,18.0,2,0,0,Semi-Furnished,18764402
+Chromepet,1306.0,2,2,11.0,24.0,1,1,1,Furnished,7207811
+Porur,1070.0,3,3,10.0,4.0,0,1,0,Semi-Furnished,9330289
+Velachery,995.0,3,2,0.0,7.0,2,0,1,Semi-Furnished,9622992
+Adyar,2155.0,3,3,10.0,6.0,0,1,0,Semi-Furnished,26465658
+Velachery,1404.0,3,3,18.0,13.0,1,0,1,Unfurnished,10283609
+Velachery,1533.0,1,1,8.0,23.0,2,0,1,Semi-Furnished,10479106
+Anna Nagar,1879.0,3,2,1.0,22.0,0,1,0,Furnished,16829397
+Velachery,2357.0,2,2,11.0,2.0,1,0,0,Unfurnished,20685500
+T Nagar,1504.0,3,3,3.0,17.0,2,1,0,Semi-Furnished,14044505
+Sholinganallur,1676.0,3,3,,15.0,1,0,0,Unfurnished,10938622
+Sholinganallur,2490.0,3,3,17.0,22.0,1,1,0,Furnished,17720816
+Adyar,2123.0,3,3,14.0,18.0,1,0,0,Furnished,22345580
+T Nagar,1987.0,5,5,18.0,18.0,1,0,0,Furnished,19212019
+Sholinganallur,1903.0,4,5,12.0,17.0,1,0,0,Furnished,13496508
+Velachery,1192.0,4,4,18.0,,2,1,0,Semi-Furnished,8974273
+Chromepet,2706.0,4,4,16.0,15.0,1,1,0,Unfurnished,14333867
+Sholinganallur,727.0,2,2,5.0,7.0,1,1,0,Semi-Furnished,6453765
+Anna Nagar,1335.0,2,2,15.0,27.0,2,1,0,Semi-Furnished,12352701
+Adyar,1120.0,3,3,11.0,0.0,2,1,0,Semi-Furnished,15826788
+Sholinganallur,836.0,2,2,18.0,16.0,0,1,0,Furnished,6207585
+Adyar,,3,4,4.0,11.0,1,1,1,Semi-Furnished,22081366
+Sholinganallur,2381.0,2,2,16.0,,1,1,0,Semi-Furnished,15009140
+Ambattur,1901.0,3,3,0.0,10.0,1,1,0,Unfurnished,11542225
+Sholinganallur,2651.0,3,3,,4.0,1,1,0,Unfurnished,21220525
+T Nagar,1041.0,3,2,14.0,26.0,1,0,1,Semi-Furnished,8768301
+Sholinganallur,2676.0,3,3,20.0,11.0,2,1,1,Semi-Furnished,20964754
+Velachery,,4,4,20.0,16.0,2,1,1,Unfurnished,10422338
+Velachery,674.0,3,4,10.0,5.0,0,0,0,Unfurnished,6188627
+Ambattur,2775.0,4,4,12.0,,1,0,0,Semi-Furnished,18320355
+T Nagar,2689.0,1,1,4.0,4.0,1,0,0,Unfurnished,26840733
+Ambattur,,5,5,0.0,24.0,1,1,0,Furnished,10940534
+Ambattur,640.0,3,4,11.0,27.0,1,1,1,Unfurnished,5000000
+Anna Nagar,2681.0,2,2,10.0,13.0,2,0,0,Furnished,27487573
+Adyar,2300.0,2,2,16.0,4.0,1,1,1,Semi-Furnished,28936454
+Adyar,2001.0,3,3,3.0,21.0,1,1,0,Unfurnished,16956039
+Adyar,1187.0,2,3,14.0,23.0,2,0,1,Semi-Furnished,10977722
+Adyar,2222.0,2,2,8.0,26.0,1,1,0,Semi-Furnished,21002436
+Porur,941.0,3,3,20.0,0.0,1,1,0,Semi-Furnished,8904063
+Adyar,2674.0,3,3,19.0,17.0,1,1,0,Unfurnished,23460077
+T Nagar,1245.0,3,3,18.0,15.0,0,1,0,Unfurnished,10079317
+Chromepet,1330.0,4,5,18.0,8.0,2,1,0,Unfurnished,8736272
+Adyar,767.0,3,4,11.0,18.0,0,1,1,Semi-Furnished,8093980
+Chromepet,1209.0,3,3,4.0,21.0,1,0,0,Unfurnished,6501918
+Anna Nagar,2372.0,2,2,9.0,4.0,1,1,0,Semi-Furnished,26690894
+Adyar,2640.0,3,3,16.0,26.0,2,1,0,Semi-Furnished,23732457
+Porur,1054.0,2,1,4.0,1.0,1,1,0,Unfurnished,8585752
+Sholinganallur,2308.0,5,4,15.0,14.0,0,0,1,Semi-Furnished,16683288
+Chromepet,1301.0,4,5,6.0,6.0,0,1,1,Furnished,9932884
+Porur,,3,3,8.0,3.0,1,0,1,Furnished,18434694
+Chromepet,,2,2,2.0,0.0,1,1,1,Furnished,6363068
+Anna Nagar,2445.0,4,5,14.0,12.0,1,0,1,Unfurnished,25728725
+Anna Nagar,1986.0,4,4,15.0,19.0,1,0,0,Semi-Furnished,18145797
+Porur,1292.0,2,2,17.0,21.0,0,0,0,Unfurnished,7004603
+Chromepet,1994.0,2,3,13.0,6.0,2,0,0,Semi-Furnished,14083919
+Ambattur,1393.0,4,4,2.0,14.0,1,1,0,Semi-Furnished,8002045
+T Nagar,628.0,2,2,11.0,22.0,1,1,0,Semi-Furnished,5768735
+T Nagar,748.0,4,5,8.0,13.0,1,1,1,Unfurnished,7772206
+Porur,1919.0,3,4,6.0,22.0,2,0,0,Semi-Furnished,11336972
+T Nagar,2658.0,2,2,8.0,18.0,1,0,0,Unfurnished,21482474
+Ambattur,1736.0,4,4,12.0,21.0,2,1,1,Unfurnished,8633430
+Chromepet,786.0,2,2,17.0,23.0,2,1,1,Semi-Furnished,5000000
+Velachery,1850.0,3,4,4.0,,0,1,0,Semi-Furnished,12831013
+Porur,,2,3,12.0,23.0,2,1,0,Unfurnished,11036015
+Porur,697.0,1,1,3.0,17.0,1,0,1,Unfurnished,5000000
+Adyar,654.0,3,3,1.0,9.0,0,1,0,Furnished,9667305
+Ambattur,1357.0,3,3,15.0,8.0,2,1,0,Semi-Furnished,9267034
+Velachery,1005.0,3,2,8.0,24.0,2,0,0,Unfurnished,6809051
+Chromepet,2716.0,4,4,8.0,7.0,1,0,0,Unfurnished,16753066
+T Nagar,1912.0,3,3,5.0,25.0,1,1,1,Furnished,17141380
+Chromepet,2385.0,2,3,10.0,9.0,1,0,0,Unfurnished,13425983
+T Nagar,1350.0,2,2,,16.0,2,0,1,Unfurnished,11972201
+Adyar,,4,4,3.0,1.0,1,1,1,Furnished,32618130
+Ambattur,964.0,3,3,12.0,5.0,1,0,1,Unfurnished,6427740
+Adyar,2626.0,3,3,12.0,25.0,0,0,0,Furnished,26741685
+T Nagar,,2,2,12.0,4.0,1,1,0,Furnished,13074247
+Ambattur,753.0,2,2,1.0,27.0,2,1,0,Furnished,5000000
+Ambattur,2124.0,3,4,8.0,8.0,1,1,0,Furnished,13473947
+Sholinganallur,2720.0,4,5,7.0,4.0,2,1,1,Unfurnished,23361943
+Sholinganallur,,3,3,6.0,17.0,1,1,0,Furnished,11810067
+Velachery,,4,3,3.0,25.0,2,1,0,Semi-Furnished,15031334
+T Nagar,1840.0,3,3,17.0,,1,0,0,Furnished,15525929
+T Nagar,660.0,2,2,,8.0,1,1,1,Semi-Furnished,7493753
+Porur,1538.0,3,3,5.0,16.0,1,1,1,Furnished,11145848
+Porur,2239.0,2,1,11.0,26.0,1,0,0,Unfurnished,12291516
+Chromepet,2689.0,2,2,11.0,16.0,1,0,1,Furnished,15383057
+Porur,624.0,4,4,20.0,11.0,2,1,0,Unfurnished,5397795
+Adyar,1662.0,3,3,7.0,6.0,1,0,0,Unfurnished,17673757
+Velachery,730.0,3,4,0.0,26.0,1,0,1,Furnished,6075391
+Adyar,1852.0,2,1,3.0,2.0,0,1,0,Unfurnished,22222063
+Velachery,707.0,2,1,20.0,9.0,0,1,1,Furnished,6819315
+Velachery,771.0,2,2,10.0,1.0,1,0,0,Furnished,8313845
+Chromepet,2058.0,2,3,2.0,24.0,2,0,0,Furnished,11955200
+T Nagar,701.0,3,3,12.0,2.0,2,0,1,Semi-Furnished,9538971
+Adyar,2236.0,2,2,16.0,15.0,0,1,0,Semi-Furnished,22460431
+Anna Nagar,1640.0,3,2,9.0,1.0,1,1,1,Unfurnished,18302939
+Porur,929.0,1,1,20.0,27.0,1,0,1,Semi-Furnished,5824474
+Sholinganallur,2120.0,2,2,11.0,23.0,1,1,0,Unfurnished,12334171
+Adyar,611.0,2,2,14.0,9.0,1,0,0,Furnished,8435798
+Adyar,1941.0,3,4,20.0,5.0,1,1,0,Unfurnished,22145704
+Porur,815.0,3,3,9.0,,1,1,0,Furnished,5637890
+Adyar,938.0,3,4,13.0,25.0,0,1,0,Furnished,9971405
+Chromepet,2399.0,3,2,12.0,10.0,2,1,0,Furnished,15291031
+Porur,2350.0,3,4,4.0,22.0,0,0,0,Furnished,14665399
+Adyar,2108.0,1,1,5.0,6.0,1,1,0,Semi-Furnished,24630676
+Adyar,1309.0,2,3,1.0,26.0,1,1,1,Unfurnished,11947038
+Ambattur,1823.0,4,3,16.0,14.0,1,0,1,Furnished,10805996
+T Nagar,1712.0,3,3,3.0,5.0,2,1,1,Unfurnished,17443993
+T Nagar,1891.0,2,2,13.0,19.0,2,0,0,Unfurnished,15541896
+Chromepet,1088.0,4,4,9.0,26.0,2,1,1,Unfurnished,6242037
+Ambattur,2161.0,3,3,2.0,8.0,1,0,0,Furnished,14643349
+Ambattur,646.0,2,2,2.0,21.0,2,1,0,Semi-Furnished,5000000
+Porur,1377.0,3,3,14.0,19.0,1,0,1,Unfurnished,8274151
+T Nagar,1639.0,3,3,5.0,11.0,2,1,0,Unfurnished,15604904
+Adyar,1310.0,3,4,,18.0,1,1,0,Semi-Furnished,14041019
+Porur,1000.0,2,2,11.0,19.0,2,1,1,Furnished,7164663
+Sholinganallur,2417.0,2,1,19.0,2.0,2,0,1,Semi-Furnished,20841906
+Velachery,849.0,3,3,10.0,14.0,2,1,0,Semi-Furnished,7462469
+Ambattur,990.0,3,2,3.0,1.0,1,1,0,Unfurnished,6770847
+Adyar,934.0,4,5,5.0,20.0,0,0,0,Furnished,10118443
+Velachery,1228.0,3,3,0.0,1.0,2,0,0,Semi-Furnished,12642611
+Adyar,,1,1,,21.0,1,1,1,Semi-Furnished,7004070
+Velachery,2121.0,3,4,,2.0,2,1,0,Semi-Furnished,20269276
+Adyar,1426.0,2,3,14.0,5.0,1,0,1,Unfurnished,18012433
+Adyar,1326.0,3,3,16.0,14.0,1,0,0,Unfurnished,13869232
+Adyar,,3,4,7.0,26.0,2,0,0,Semi-Furnished,19887105
+Sholinganallur,1589.0,2,3,,9.0,1,1,0,Unfurnished,11720164
+Porur,1534.0,3,3,20.0,8.0,1,1,1,Furnished,12734292
+Sholinganallur,1001.0,2,2,9.0,0.0,1,1,0,Furnished,9795091
+Ambattur,2066.0,1,1,14.0,15.0,1,1,0,Semi-Furnished,11303474
+T Nagar,1214.0,2,2,8.0,5.0,2,1,0,Furnished,15437625
+Anna Nagar,1896.0,2,2,1.0,8.0,1,0,0,Furnished,21280698
+Chromepet,1782.0,5,5,4.0,26.0,2,0,0,Furnished,10886200
+Anna Nagar,1721.0,3,3,5.0,3.0,2,0,1,Unfurnished,19550528
+Ambattur,730.0,2,2,6.0,26.0,1,1,0,Furnished,5000000
+Adyar,1794.0,3,2,20.0,27.0,2,1,0,Unfurnished,16167422
+Ambattur,782.0,2,2,0.0,,1,0,1,Furnished,6430410
+Adyar,963.0,5,4,6.0,3.0,1,0,1,Unfurnished,12413210
+Chromepet,638.0,3,3,19.0,0.0,2,1,0,Unfurnished,5541540
+Velachery,1972.0,3,3,11.0,18.0,0,1,0,Furnished,14670413
+Ambattur,1520.0,2,3,15.0,25.0,1,0,1,Unfurnished,7210089
+Adyar,615.0,3,2,15.0,24.0,1,1,1,Semi-Furnished,6413590
+Sholinganallur,1092.0,3,3,10.0,9.0,1,1,1,Unfurnished,8628483
+Ambattur,2049.0,4,4,20.0,20.0,1,0,0,Semi-Furnished,9694276
+Velachery,1731.0,1,1,3.0,14.0,2,1,0,Semi-Furnished,13224016
+Sholinganallur,910.0,2,1,12.0,26.0,1,0,0,Unfurnished,5553440
+Porur,1338.0,5,5,6.0,,1,1,0,Semi-Furnished,9329919
+Velachery,1145.0,3,4,3.0,18.0,0,1,0,Furnished,8686169
+Sholinganallur,850.0,2,2,14.0,15.0,1,1,1,Unfurnished,6283579
+Sholinganallur,1358.0,2,2,18.0,20.0,1,1,0,Semi-Furnished,8670449
+Ambattur,2404.0,5,5,8.0,26.0,1,0,0,Semi-Furnished,12872350
+Adyar,1897.0,1,1,10.0,23.0,1,1,0,Furnished,19204569
+Anna Nagar,2231.0,3,3,7.0,21.0,1,1,0,Semi-Furnished,19302783
+Ambattur,2514.0,3,4,0.0,3.0,1,1,0,Unfurnished,15539469
+Chromepet,1413.0,2,2,7.0,1.0,1,1,1,Semi-Furnished,10446187
+Velachery,628.0,3,3,12.0,24.0,2,1,0,Semi-Furnished,5001770
+Sholinganallur,1557.0,2,2,3.0,12.0,2,1,0,Unfurnished,10454817
+Anna Nagar,2632.0,2,2,7.0,27.0,1,0,1,Unfurnished,19839091
+Anna Nagar,1076.0,4,4,2.0,0.0,2,1,0,Semi-Furnished,14818932
+Velachery,917.0,4,4,8.0,16.0,2,1,0,Semi-Furnished,7034764
+T Nagar,844.0,3,3,1.0,12.0,1,1,1,Unfurnished,8299178
+Sholinganallur,1347.0,3,3,1.0,3.0,0,1,1,Unfurnished,10966271
+Adyar,1296.0,2,2,12.0,6.0,2,0,0,Furnished,16960437
+Ambattur,871.0,1,1,14.0,16.0,2,0,1,Furnished,5384842
+Ambattur,2371.0,2,2,11.0,8.0,1,1,0,Semi-Furnished,14626415
+Porur,1862.0,2,1,3.0,3.0,2,1,0,Furnished,17166694
+Velachery,865.0,2,3,7.0,18.0,1,0,0,Semi-Furnished,6106333
+T Nagar,1520.0,2,1,8.0,0.0,2,1,1,Unfurnished,16830350
+Chromepet,939.0,2,3,4.0,9.0,2,0,0,Furnished,8234772
+Porur,988.0,2,1,19.0,3.0,1,1,0,Unfurnished,7724321
+Anna Nagar,2650.0,3,3,17.0,8.0,2,1,0,Semi-Furnished,27419433
+Ambattur,1765.0,4,3,10.0,12.0,1,0,0,Unfurnished,9390991
+Chromepet,975.0,2,3,14.0,13.0,1,0,1,Unfurnished,5920747
+Ambattur,2633.0,4,4,8.0,9.0,2,0,0,Furnished,16917286
+Porur,745.0,4,4,16.0,5.0,0,1,0,Semi-Furnished,6631605
+Sholinganallur,2581.0,2,2,,15.0,1,0,0,Furnished,19045717
+T Nagar,892.0,4,4,6.0,,1,0,0,Unfurnished,9854839
+Ambattur,1031.0,3,3,9.0,16.0,1,1,1,Unfurnished,5537701
+Chromepet,1304.0,3,4,9.0,9.0,1,1,1,Semi-Furnished,9272820
+Adyar,2598.0,2,2,12.0,17.0,2,1,0,Semi-Furnished,25564157
+Adyar,998.0,3,3,18.0,26.0,0,1,1,Semi-Furnished,9978354
+T Nagar,1563.0,2,2,10.0,21.0,1,0,1,Unfurnished,11345695
+Chromepet,2641.0,3,3,12.0,17.0,1,1,0,Semi-Furnished,14547340
+Ambattur,2428.0,3,3,20.0,2.0,2,1,0,Semi-Furnished,15038570
+Anna Nagar,2708.0,3,3,7.0,19.0,2,1,1,Semi-Furnished,23599321
+Sholinganallur,1538.0,3,3,7.0,26.0,2,0,0,Furnished,11156809
+T Nagar,1309.0,3,4,3.0,,2,1,1,Unfurnished,11241514
+Ambattur,1406.0,2,2,14.0,,2,0,0,Furnished,7632340
+Chromepet,2063.0,2,2,10.0,27.0,1,1,0,Semi-Furnished,10874009
+Chromepet,1925.0,4,4,10.0,14.0,1,0,0,Furnished,12398571
+Velachery,610.0,2,3,0.0,14.0,1,0,0,Furnished,5362230
+T Nagar,1685.0,1,1,16.0,3.0,2,0,1,Semi-Furnished,20837210
+Anna Nagar,2468.0,2,2,14.0,26.0,2,0,0,Unfurnished,20297668
+Adyar,1371.0,2,3,19.0,8.0,1,1,0,Unfurnished,14603635
+Chromepet,2194.0,5,4,5.0,26.0,2,0,1,Furnished,12114404
+Chromepet,2207.0,3,2,14.0,25.0,1,1,0,Furnished,12154926
+Ambattur,1933.0,4,4,8.0,18.0,1,0,0,Unfurnished,9864423
+Ambattur,1484.0,3,4,13.0,23.0,1,0,1,Semi-Furnished,7638170
+Sholinganallur,1989.0,3,3,17.0,27.0,0,1,0,Furnished,12373698
+Porur,825.0,2,2,16.0,16.0,1,0,0,Unfurnished,5227562
+Ambattur,1424.0,3,3,17.0,10.0,1,1,0,Unfurnished,8230609
+Chromepet,1536.0,2,2,4.0,24.0,1,1,0,Unfurnished,6857326
+Anna Nagar,2511.0,4,4,19.0,8.0,1,0,0,Unfurnished,25475081
+Velachery,2396.0,4,4,19.0,9.0,2,0,0,Unfurnished,18130813
+Adyar,653.0,2,2,8.0,17.0,2,0,0,Furnished,6950914
+Ambattur,1326.0,5,5,10.0,19.0,2,0,0,Furnished,8501716
+Sholinganallur,2144.0,4,4,0.0,12.0,1,0,0,Semi-Furnished,15359985
+Anna Nagar,1643.0,3,3,17.0,7.0,1,0,0,Semi-Furnished,17630053
+Porur,2513.0,2,3,5.0,6.0,2,0,0,Semi-Furnished,18642477
+Sholinganallur,2376.0,3,2,1.0,16.0,1,1,1,Semi-Furnished,16353533
+T Nagar,2196.0,3,4,14.0,20.0,0,1,1,Semi-Furnished,19358526
+Adyar,2514.0,2,3,20.0,,1,1,0,Semi-Furnished,21991844
+Porur,1449.0,1,1,13.0,14.0,1,0,0,Furnished,10164740
+Velachery,2709.0,3,3,4.0,19.0,1,0,0,Semi-Furnished,18312949
+Porur,602.0,2,2,,14.0,1,1,0,Semi-Furnished,5000000
+Velachery,759.0,3,3,5.0,0.0,1,1,0,Unfurnished,7493452
+Chromepet,1380.0,4,4,17.0,24.0,0,1,0,Furnished,8414498
+Sholinganallur,1492.0,4,3,13.0,13.0,1,0,0,Semi-Furnished,10870122
+Sholinganallur,2630.0,2,2,9.0,4.0,1,1,1,Unfurnished,20538964
+Chromepet,1179.0,4,5,13.0,10.0,1,1,0,Semi-Furnished,8131566
+T Nagar,2533.0,1,1,12.0,15.0,1,0,0,Furnished,24013977
+Adyar,1980.0,1,2,2.0,,1,1,1,Semi-Furnished,26029555
+Adyar,1890.0,3,3,5.0,7.0,1,1,0,Semi-Furnished,23128238
+Porur,2240.0,2,3,7.0,10.0,1,0,0,Unfurnished,16156067
+Sholinganallur,1551.0,2,2,11.0,17.0,1,0,0,Furnished,10066687
+Porur,1587.0,3,2,12.0,2.0,1,1,0,Unfurnished,12470166
+Anna Nagar,1818.0,2,2,10.0,25.0,2,1,0,Furnished,16011288
+Adyar,1520.0,2,1,11.0,,1,0,0,Semi-Furnished,19704306
+Adyar,,3,3,0.0,10.0,1,0,0,Semi-Furnished,22833633
+T Nagar,,3,4,16.0,,1,0,0,Semi-Furnished,7915172
+Sholinganallur,1120.0,3,3,15.0,17.0,1,1,0,Semi-Furnished,8373082
+T Nagar,2086.0,2,2,10.0,15.0,1,0,1,Furnished,21411552
+Velachery,639.0,3,3,12.0,22.0,1,1,1,Semi-Furnished,5026337
+Ambattur,,2,3,17.0,9.0,2,0,0,Semi-Furnished,13535331
+T Nagar,2018.0,1,1,10.0,17.0,1,0,0,Semi-Furnished,18188218
+Velachery,1554.0,4,4,11.0,5.0,0,1,0,Unfurnished,13439529
+Porur,1583.0,2,2,5.0,18.0,1,1,1,Semi-Furnished,10518912
+T Nagar,1574.0,2,2,8.0,3.0,2,1,0,Semi-Furnished,17812406
+Sholinganallur,637.0,3,3,15.0,26.0,0,0,0,Furnished,5048030
+Chromepet,1874.0,3,4,3.0,12.0,2,1,0,Semi-Furnished,11745541
+Ambattur,1799.0,3,3,2.0,23.0,1,0,0,Unfurnished,8068175
+Anna Nagar,2225.0,2,3,15.0,13.0,2,1,0,Semi-Furnished,20878080
+Ambattur,1513.0,2,1,11.0,2.0,2,0,0,Unfurnished,9534379
+Velachery,1053.0,2,2,10.0,9.0,1,1,0,Semi-Furnished,9025611
+Anna Nagar,636.0,2,3,4.0,5.0,1,1,0,Unfurnished,7080867
+Velachery,2311.0,3,2,17.0,0.0,1,0,0,Furnished,23411442
+Ambattur,1395.0,4,5,18.0,22.0,1,1,1,Unfurnished,6948502
+Velachery,1572.0,3,3,5.0,23.0,2,0,0,Semi-Furnished,10339534
+T Nagar,1192.0,4,4,17.0,26.0,1,0,0,Semi-Furnished,10676245
+Sholinganallur,1737.0,3,4,5.0,13.0,1,1,0,Semi-Furnished,13541644
+Anna Nagar,1924.0,3,3,3.0,7.0,1,0,0,Semi-Furnished,21914260
+Adyar,917.0,2,1,11.0,18.0,2,1,0,Unfurnished,8689769
+Adyar,2762.0,3,3,18.0,13.0,1,0,1,Furnished,31830236
+Adyar,1946.0,3,3,1.0,9.0,0,0,0,Furnished,23041581
+Anna Nagar,2191.0,2,3,16.0,16.0,0,0,1,Semi-Furnished,20483036
+Adyar,2489.0,2,2,10.0,8.0,2,0,0,Semi-Furnished,28913912
+Sholinganallur,2687.0,5,5,10.0,5.0,1,1,0,Semi-Furnished,25330950
+Anna Nagar,2596.0,2,2,20.0,10.0,1,1,0,Unfurnished,26090858
+T Nagar,2372.0,2,2,15.0,24.0,1,1,0,Semi-Furnished,19359450
+Chromepet,1912.0,3,3,1.0,6.0,1,1,1,Unfurnished,12553451
+Velachery,1885.0,4,4,1.0,16.0,0,0,1,Semi-Furnished,14572586
+Sholinganallur,815.0,3,4,,27.0,2,0,1,Furnished,6258391
+Anna Nagar,2739.0,3,3,12.0,27.0,2,0,1,Unfurnished,23112981
+Anna Nagar,2304.0,2,2,9.0,0.0,1,0,1,Semi-Furnished,26700177
+Adyar,962.0,3,3,7.0,21.0,2,1,0,Semi-Furnished,9330696
